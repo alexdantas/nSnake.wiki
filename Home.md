@@ -1,5 +1,5 @@
 Welcome to the nSnake Wiki!
 
-Currently there's nothing here, but eventually i'll add some information about the project.
+Currently there's nothing here, everything's at the nSnake Main Page.
 
-If you already have tested nSnake, why don't you post your experiences here?
+# [Click here to go to the nSnake Main Page](http://alexdantas.net/projects/nsnake/) #
