@@ -24,6 +24,7 @@ Also, it's all over the web!
 
 [home]:        http://nsnake.alexdantas.net/
 [news]:        http://alexdantas.net/stuff/posts/category/projects/nsnake/
+[rss]:         http://alexdantas.net/stuff/posts/category/projects/nsnake/feed/
 [github]:      https://github.com/alexdantas/nsnake
 [bitbucket]:   https://bitbucket.org/alexdantas/nsnake
 [sourceforge]: https://sourceforge.net/projects/nsnake/
