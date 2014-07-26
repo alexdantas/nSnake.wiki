@@ -87,3 +87,4 @@ Besides the ones above, there are plenty of _alternative_ metadata keys you may 
 | key           | description |
 | ------------- | ----------- |
 | **website**   | Link to a website. It can be the author's homepage, the place where one can download other maps, and so on. |
+| **thanks**    | Anything or anyone you might want to give credits to. If you make a map based on another it's a nice idea to thank the previous author here. |
