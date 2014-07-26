@@ -9,15 +9,17 @@ nSnake's file format is very simple. It's a textual description of the map, with
 
 Also, make sure the file name ends with `.nsnake`, otherwise it won't get recognized by the game.
 
-Let's see an example:
+## Example
+
+Let's see an example of level file:
 
 ```
 ; This is a level file for the nSnake game
 
-name    = A Fine Name
-author  = Your Name
+name    = Arena 01
+author  = Alexandre Dantas
 date    = Jul 22, 2014
-comment = Anything to the end of the line
+comment = The very first level made for nSnake!
 
 start
 ################################################################################
@@ -44,6 +46,9 @@ start
 end
 ```
 
+As you can see it's pretty intuitive; anything between `start` and `end` is a level, everything else is metadata.
+See sections below for detailed description.
+
 ## The level definition
 
 | character     | effect |
@@ -51,3 +56,25 @@ end
 | `#`           | A wall the player can collide |
 | `@`           | Player's starting point. It will always start running to the right |
 | anything else | Blank space, will be ignored |
+
+## The metadata
+
+Anything that's **not** between `start` and `end` is interpreted as metadata.
+
+They are pairs of key and value
+
+**Any metadata is optional**. But some are _recommended_, since they might be shown in-game on future versions. If you make a map, consider including those:
+
+| key           | description |
+| ------------- | ----------- |
+| **name**      | Name of the level. While the file name is something short and without spaces, here you can elaborate more. |
+| **author**    | Name of who made this level. You can place you whole name, a nickname or anything. To include more info about you, see the other metadata keys below. |
+| **date**      | Date when the level was made. It's recommended to be on the format `MMM DD, YYYY` (like `Jul 21, 2014`) |
+| **comment**   | Pretty much anything you want (a message to the player, random song lyrics, etc). It goes to the end of line and it's recommended to not extend that much. Keeping less than 80 characters should be safe. |
+
+Besides the ones above, there are plenty of _alternative_ metadata keys you may use. Don't worry about them, though:
+
+
+| key           | description |
+| ------------- | ----------- |
+| **website**   | Link to a website. It can be the author's homepage, the place where one can download other maps, and so on. |
