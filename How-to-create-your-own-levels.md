@@ -1,13 +1,6 @@
 ## Summary
 
-nSnake's file format is very simple. It's a textual description of the map, with some metadata attached.
-
-- All lines starting with `;` or `#` are comments and will be ignored
-- Blank lines are also ignored
-- Metadata is placed in a `key=value` fashion; blank spaces are ignored on both sides
-- The level definition must be within `start` and `end` lines.
-
-Also, make sure the file name ends with `.nsnake`, otherwise it won't get recognized by the game.
+nSnake's file format is very simple: you create a file ending with `.nsnake`, make a textual description of the map and some metadata attached.
 
 ## Example
 
@@ -48,6 +41,15 @@ end
 
 As you can see it's pretty intuitive; anything between `start` and `end` is a level, everything else is metadata.
 See sections below for detailed description.
+
+## General rules
+
+- All lines starting with `;` or `#` are _comments_ and will be ignored
+- _Blank lines_ are also ignored
+- Metadata is placed in a `key=value` fashion; blank spaces are ignored on both sides
+- The level definition must be within `start` and `end` lines.
+
+Also, make sure the file name ends with `.nsnake`, otherwise it won't get recognized by the game.
 
 ## The level definition
 
