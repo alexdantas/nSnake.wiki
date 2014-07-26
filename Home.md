@@ -30,4 +30,3 @@ Also, it's all over the web!
 [sourceforge]: https://sourceforge.net/projects/nsnake/
 [gitcafe]:     https://gitcafe.com/alexdantas/nsnake
 [googlecode]:  http://code.google.com/p/nsnake/
-i
