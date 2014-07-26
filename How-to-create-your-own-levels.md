@@ -62,9 +62,11 @@ Also, make sure the file name ends with `.nsnake`, otherwise it won't get recogn
 
 | character     | effect |
 | ------------- | ------ |
-| `#`           | A wall the player can collide |
-| `@`           | Player's starting point. It will always start running to the right |
-| anything else | Blank space, will be ignored |
+| `#`             | A wall the player hits and dies |
+| `@`             | Player's starting point. It will always start running to the right |
+| _anything else_ | Blank space, where the player can walk |
+
+On future versions it might use other characters. To keep backwards compatibility, if it's an unknown character it's considered blank.
 
 ## The metadata
 
