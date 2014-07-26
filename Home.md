@@ -26,3 +26,4 @@ Also, it's all over the web!
 [bitbucket]:   https://bitbucket.org/alexdantas/nsnake
 [sourceforge]: https://sourceforge.net/projects/nsnake/
 [gitcafe]:     https://gitcafe.com/alexdantas/nsnake
+[googlecode]:  http://code.google.com/p/nsnake/
