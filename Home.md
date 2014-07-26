@@ -22,6 +22,8 @@ Also, it's all over the web!
 * [Package on Arch Linux (AUR)](https://aur.archlinux.org/packages/nsnake/)
 * [Package on Slackware (SlackBuilds)](http://slackbuilds.org/repository/14.1/games/nSnake/)
 
+[home]:        http://nsnake.alexdantas.net/
+[news]:        http://alexdantas.net/stuff/posts/category/projects/nsnake/
 [github]:      https://github.com/alexdantas/nsnake
 [bitbucket]:   https://bitbucket.org/alexdantas/nsnake
 [sourceforge]: https://sourceforge.net/projects/nsnake/
