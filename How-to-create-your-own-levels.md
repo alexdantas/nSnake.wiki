@@ -1,10 +1,17 @@
 ## Summary
 
-nSnake's file format is very simple: you create a file ending with `.nsnake`, make a textual description of the map and some metadata attached.
+It's very simple to make a level for nSnake:
+
+1. Create a file ending with `.nsnake`
+2. Describe the map with ASCII characters
+3. Add some metadata (map name, author, date made)
+4. Place it on `~/.local/share/nsnake/levels`
+
+The first and last steps are important; the game will not recognize the file unless it has the proper file extension and is at the right place.
 
 ## Example
 
-Let's see an example of level file:
+Let's see an example of a level file:
 
 ```
 ; This is a level file for the nSnake game
