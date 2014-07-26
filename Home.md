@@ -1,5 +1,23 @@
 Welcome to the nSnake Wiki!
+![menu](http://nsnake.alexdantas.net/images/arcade-menu.png)
 
-Currently there's nothing here, everything's at the nSnake Main Page.
+Check the sidebar on the right for specific info on the game.
 
-# [Click here to go to the nSnake Main Page](http://alexdantas.net/projects/nsnake/) #
+## Links
+
+Some interesting links if you're interested on nsnake:
+
+* [nSnake homepage][home]
+* [Up-to-date nsnake news][news] ([RSS feed][rss])
+
+Also, it's all over the web!
+
+* [Source on GitHub][github]
+* [Source on Bitbucket][bitbucket]
+* [Source on Sourceforge][sourceforge]
+* [Source on Google Code][googlecode]
+* [Source on Gitcafe][gitcafe]
+* [Package on Debian](https://tracker.debian.org/pkg/nsnake)
+* [Package on Fedora](https://apps.fedoraproject.org/packages/nsnake)
+* [Package on Arch Linux (AUR)](https://aur.archlinux.org/packages/nsnake/)
+* [Package on Slackware (SlackBuilds)](http://slackbuilds.org/repository/14.1/games/nSnake/)
