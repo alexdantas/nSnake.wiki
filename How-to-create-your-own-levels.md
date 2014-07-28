@@ -60,13 +60,22 @@ Also, make sure the file name ends with `.nsnake`, otherwise it won't get recogn
 
 ## The level definition
 
+"Draw" the map with ASCII characters. Here's what each one do:
+
 | character     | effect |
 | ------------- | ------ |
 | `#`             | A wall the player hits and dies |
 | `@`             | Player's starting point. It will always start running to the right |
 | _anything else_ | Blank space, where the player can walk |
 
-On future versions it might use other characters. To keep backwards compatibility, if it's an unknown character it's considered blank.
+On future versions it might use other characters.
+To keep backwards compatibility, if it's an unknown character it's considered blank.
+
+Instead of placing each character one at a time, you could use an _ASCII art editor_.
+
+Unfortunately I couldn't find a good one for Linux. If someone has an idea, please edit here.
+
+For Windows there's [ASCII Art Studio](http://www.torchsoft.com/en/aas_information.html) (click on "Download" on the left bar),
 
 ## The metadata
 
