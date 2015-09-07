@@ -75,7 +75,9 @@ Instead of placing each character one at a time, you could use an _ASCII art edi
 
 Unfortunately I couldn't find a good one for Linux. If someone has an idea, please edit here.
 
-For Windows there's [ASCII Art Studio](http://www.torchsoft.com/en/aas_information.html) (click on "Download" on the left bar),
+For Windows there's [ASCII Art Studio](http://www.torchsoft.com/en/aas_information.html) (click on "Download" on the left bar).
+
+Alternatively, there is [JavE](http://www.jave.de/) for Windows, Linux and Mac.
 
 ## The metadata
 
