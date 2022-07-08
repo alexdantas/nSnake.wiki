@@ -1,5 +1,5 @@
 ## 007 nsnake level:
-file: [007.txt](https://github.com/alexdantas/nSnake/files/9075222/007.txt) ; change extension from `.txt` to `.nsnake`, then store the file in `~/.local/share/nsnake/levels/`
+file: [007.txt](https://github.com/alexdantas/nSnake/files/9075263/007.txt); change extension from `.txt` to `.nsnake`, then store the file in `~/.local/share/nsnake/levels/`
 
 ```
 ;badger
